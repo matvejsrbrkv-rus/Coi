@@ -1,0 +1,8 @@
+pywebview
+requests
+sounddevice
+vosk
+pyttsx3
+keyboard
+numpy
+urllib3
